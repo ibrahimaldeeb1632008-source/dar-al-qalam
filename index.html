@@ -57,10 +57,20 @@
   <section id="books" class="sec">
     <div class="wrap">
       <div class="sec-head">
-        <h2 class="sec-title">الكتب</h2>
-        <p class="sec-sub"><span id="book-count">أربعة كتب</span> حتى الآن، وكل كتاب بسعره وعدد صفحاته. اختار الكتاب، واضغط «اطلب على واتساب».</p>
+        <h2 class="sec-title">المكتبة</h2>
+        <p class="sec-sub"><span id="book-count">أربعة كتب</span> حتى الآن، في أربعة أقسام. ابحث بالاسم أو اختار القسم، واضغط على الكتاب تشوف تفاصيله.</p>
       </div>
+
+      <div class="tools-bar">
+        <div class="search-wrap">
+          <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm5 12 4.5 4.5"/></svg>
+          <input id="q" class="search" type="search" placeholder="ابحث باسم الكتاب" aria-label="ابحث باسم الكتاب" autocomplete="off">
+        </div>
+        <div id="chips" class="chips" role="group" aria-label="أقسام الكتب"></div>
+      </div>
+
       <div id="book-grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>مفيش كتاب بالاسم ده في القسم ده. جرّب كلمة تانية أو اختار «كل الكتب».</p>
       <noscript>
         <p class="sec-sub">لعرض الكتب والأسعار فعّل الجافاسكريبت في المتصفح، أو اطلب مباشرة على واتساب:
           <a href="https://wa.me/201004796054">01004796054</a>.</p>
