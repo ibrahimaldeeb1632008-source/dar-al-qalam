@@ -92,6 +92,15 @@
     });
   }
 
+  /* ---- عدد الكتب في العنوان ---- */
+  var countEl = document.getElementById("book-count");
+  if (countEl && Array.isArray(S.books)) {
+    var n = S.books.length;
+    var words = ["", "كتاب واحد", "كتابان", "ثلاثة كتب", "أربعة كتب", "خمسة كتب",
+                 "ستة كتب", "سبعة كتب", "ثمانية كتب", "تسعة كتب", "عشرة كتب"];
+    countEl.textContent = (n >= 1 && n <= 10) ? words[n] : (n + " كتب");
+  }
+
   /* ---- روابط واتساب العامة ---- */
   var general = "السلام عليكم، عايز أستفسر عن كتب دار القلم.";
   document.querySelectorAll("[data-wa]").forEach(function (a) {
