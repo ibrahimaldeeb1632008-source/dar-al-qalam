@@ -14,6 +14,14 @@ window.DAR_AL_QALAM = {
 
   currency: "ج.م",
 
+  /* --- الأقسام --- */
+  categories: [
+    { id: "sharia",     name: "التفسير والعلوم الشرعية" },
+    { id: "languages",  name: "تعليم اللغات" },
+    { id: "coloring",   name: "كتب التلوين" },
+    { id: "production", name: "الإنتاج والمونتاج" }
+  ],
+
   /* --- الكتب ---
      price: السعر بالجنيه. لو سيبتها null هيظهر «يُعلَن قريبًا».
      pages: عدد الصفحات الحقيقي.
@@ -22,6 +30,8 @@ window.DAR_AL_QALAM = {
   books: [
     {
       id: "qabl-alkhalq",
+      slug: "qabl-alkhalq",
+      category: "sharia",
       title: "قبل الخلق",
       line: "رحلة في خلق السماوات والأرض كما جاء في القرآن الكريم، من الفيلم الوثائقي إلى الكتاب.",
       pages: 241,
@@ -31,6 +41,8 @@ window.DAR_AL_QALAM = {
     },
     {
       id: "english-steps",
+      slug: "english-steps",
+      category: "languages",
       title: "خطوات في الإنجليزية",
       line: "عشرون درسًا لبناء الكلمة والجملة، للناطقين بالعربية.",
       pages: 106,
@@ -40,6 +52,8 @@ window.DAR_AL_QALAM = {
     },
     {
       id: "coloring-kids",
+      slug: "coloring-kids",
+      category: "coloring",
       title: "أشكال وألوان",
       line: "الحروف والأرقام والحيوانات والأشكال، في كتاب تلوين للأطفال.",
       pages: 112,
@@ -49,6 +63,8 @@ window.DAR_AL_QALAM = {
     },
     {
       id: "coloring-adults",
+      slug: "coloring-adults",
+      category: "coloring",
       title: "زخارف",
       line: "مئة زخرفة هندسية إسلامية للتلوين، للكبار.",
       pages: 101,
