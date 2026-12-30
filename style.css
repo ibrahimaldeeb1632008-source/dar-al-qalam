@@ -215,6 +215,20 @@ a { color: inherit; }
   justify-content: center;
 }
 
+.offer-band {
+  margin: 1.6rem auto 0;
+  max-width: 26rem;
+  padding: 0.62rem 1.1rem;
+  border: 1px solid rgba(216, 178, 94, 0.42);
+  border-radius: 4px;
+  background: linear-gradient(180deg, rgba(216, 178, 94, 0.11), rgba(216, 178, 94, 0.04));
+  font-family: "Noto Kufi Arabic", sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.85;
+  color: var(--gold-light);
+  text-align: center;
+}
+
 /* ---------- الأزرار ---------- */
 
 .btn {
@@ -728,6 +742,18 @@ section { scroll-margin-top: 4.5rem; }
 .book-specs strong { color: var(--gold-light); font-weight: 600; }
 
 .book-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+
+.book-offer {
+  margin: 1.1rem 0 0;
+  padding: 0.62rem 1rem;
+  border: 1px solid rgba(216, 178, 94, 0.38);
+  border-radius: 4px;
+  background: rgba(216, 178, 94, 0.07);
+  font-family: "Noto Kufi Arabic", sans-serif;
+  font-size: 0.8rem;
+  line-height: 1.85;
+  color: var(--gold-light);
+}
 
 .back-link {
   display: inline-block;
