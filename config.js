@@ -86,8 +86,8 @@ window.DAR_AL_QALAM = {
       slug: "zarf",
       category: "coloring",
       title: "زخارف ونور",
-      line: "مئة زخرفة هندسية إسلامية للتلوين، للكبار.",
-      pages: 101,
+      line: "مئة وخمس زخارف هندسية إسلامية للتلوين، للكبار.",
+      pages: 112,
       price: 100,
       cover: "cover-zarf.jpg",
       flag: ""
@@ -98,7 +98,7 @@ window.DAR_AL_QALAM = {
       category: "coloring",
       title: "أشكال وألوان",
       line: "الحروف والأرقام والحيوانات والأشكال، في كتاب تلوين للأطفال.",
-      pages: 112,
+      pages: 105,
       price: 100,
       cover: "cover-kids.jpg",
       flag: ""
