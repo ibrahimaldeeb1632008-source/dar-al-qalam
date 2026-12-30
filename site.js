@@ -25,9 +25,11 @@
   }
 
   function orderMessage(book) {
-    var msg = "السلام عليكم، عايز أطلب كتاب «" + book.title + "»";
+    var msg = "السلام عليكم، عايز أطلب نسخة PDF من كتاب «" + book.title + "»";
     if (hasPrice(book)) { msg += " — " + money.format(book.price) + " " + S.currency; }
-    return msg + ".";
+    msg += ".";
+    if (S.offer && S.offer.short) { msg += "\n" + S.offer.short + "."; }
+    return msg;
   }
 
   function categoryName(id) {
@@ -256,6 +258,9 @@
       var priceSpec = document.createElement("span");
       priceSpec.innerHTML = "السعر: <strong>" + priceLabel(book) + "</strong>";
       specs.appendChild(priceSpec);
+      var fmtSpec = document.createElement("span");
+      fmtSpec.innerHTML = "الصيغة: <strong>" + (S.format || "PDF") + " — يُبعت على واتساب</strong>";
+      specs.appendChild(fmtSpec);
       info.appendChild(specs);
 
       var actions = document.createElement("p");
@@ -274,6 +279,13 @@
       actions.appendChild(cash);
       info.appendChild(actions);
 
+      if (S.offer && S.offer.text) {
+        var offerNote = document.createElement("p");
+        offerNote.className = "book-offer";
+        offerNote.textContent = S.offer.text;
+        info.appendChild(offerNote);
+      }
+
       var back = document.createElement("a");
       back.className = "back-link";
       back.href = "index.html#books";
@@ -291,6 +303,12 @@
     a.href = waLink(general);
     a.target = "_blank";
     a.rel = "noopener";
+  });
+
+  /* ---------- نص العرض ---------- */
+
+  document.querySelectorAll("[data-offer]").forEach(function (el) {
+    if (S.offer && S.offer.text) { el.textContent = S.offer.text; }
   });
 
   /* ---------- أرقام الطلب ---------- */
