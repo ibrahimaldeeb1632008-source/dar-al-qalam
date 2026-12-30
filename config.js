@@ -13,13 +13,23 @@ window.DAR_AL_QALAM = {
   vodafoneCash: "01004796054",       // رقم فودافون كاش للتحويل
 
   currency: "ج.م",
+  format: "PDF",
+
+  /* --- العرض --- */
+  offer: {
+    single: 100,
+    multi: 50,
+    text: "الكتاب بـ100 ج.م — والكتاب بـ50 ج.م لو طلبت أكتر من واحد",
+    short: "ولو طلبت أكتر من كتاب، الكتاب بـ50 ج.م"
+  },
 
   /* --- الأقسام --- */
   categories: [
-    { id: "sharia",     name: "التفسير والعلوم الشرعية" },
-    { id: "languages",  name: "تعليم اللغات" },
-    { id: "coloring",   name: "كتب التلوين" },
-    { id: "production", name: "الإنتاج والمونتاج" }
+    { id: "sharia",      name: "التفسير والعلوم الشرعية" },
+    { id: "languages",   name: "تعليم اللغات" },
+    { id: "programming", name: "البرمجة" },
+    { id: "production",  name: "الإنتاج والمونتاج" },
+    { id: "coloring",    name: "كتب التلوين" }
   ],
 
   /* --- الكتب ---
@@ -35,7 +45,7 @@ window.DAR_AL_QALAM = {
       title: "قبل الخلق",
       line: "رحلة في خلق السماوات والأرض كما جاء في القرآن الكريم، من الفيلم الوثائقي إلى الكتاب.",
       pages: 241,
-      price: 150,   /* ← 150 جنيه */
+      price: 100,
       cover: "cover-qabl-alkhalq.jpg",
       flag: "الكتاب الرئيسي"
     },
@@ -46,30 +56,74 @@ window.DAR_AL_QALAM = {
       title: "خطوات في الإنجليزية",
       line: "عشرون درسًا لبناء الكلمة والجملة، للناطقين بالعربية.",
       pages: 106,
-      price: null,  /* ← حط السعر هنا */
+      price: 100,
       cover: "cover-english-steps.jpg",
       flag: ""
     },
     {
-      id: "coloring-kids",
-      slug: "coloring-kids",
+      id: "python",
+      slug: "python",
+      category: "programming",
+      title: "البرمجة بلغة بايثون",
+      line: "بايثون بالعربي: من الصفر إلى الاحتراف.",
+      pages: 297,
+      price: 100,
+      cover: "cover-python.jpg",
+      flag: ""
+    },
+    {
+      id: "cpp",
+      slug: "cpp",
+      category: "programming",
+      title: "البرمجة بلغة سي بلس بلس",
+      line: "سي بلس بلس بالعربي: من الصفر إلى الاحتراف.",
+      pages: 327,
+      price: 100,
+      cover: "cover-cpp.jpg",
+      flag: ""
+    },
+    {
+      id: "montage",
+      slug: "montage",
+      category: "production",
+      title: "المونتاج",
+      line: "دليل عملي لتحرير الفيديو: القرار، والإيقاع، والصوت، واللون، والتسليم.",
+      pages: 24,
+      price: 100,
+      cover: "cover-montage.jpg",
+      flag: ""
+    },
+    {
+      id: "screenwriting",
+      slug: "screenwriting",
+      category: "production",
+      title: "الكتابة للشاشة",
+      line: "دليل السيناريو، مع فيلم قصير كامل مطبوع بالتنسيق المهني.",
+      pages: 22,
+      price: 100,
+      cover: "cover-screenwriting.jpg",
+      flag: ""
+    },
+    {
+      id: "zarf",
+      slug: "zarf",
+      category: "coloring",
+      title: "زخارف ونور",
+      line: "مئة زخرفة هندسية إسلامية للتلوين، للكبار.",
+      pages: 101,
+      price: 100,
+      cover: "cover-zarf.jpg",
+      flag: ""
+    },
+    {
+      id: "kids",
+      slug: "kids",
       category: "coloring",
       title: "أشكال وألوان",
       line: "الحروف والأرقام والحيوانات والأشكال، في كتاب تلوين للأطفال.",
       pages: 112,
-      price: null,  /* ← حط السعر هنا */
-      cover: "cover-coloring-kids.jpg",
-      flag: ""
-    },
-    {
-      id: "coloring-adults",
-      slug: "coloring-adults",
-      category: "coloring",
-      title: "زخارف",
-      line: "مئة زخرفة هندسية إسلامية للتلوين، للكبار.",
-      pages: 101,
-      price: null,  /* ← حط السعر هنا */
-      cover: "cover-coloring-adults.jpg",
+      price: 100,
+      cover: "cover-kids.jpg",
       flag: ""
     }
   ]
