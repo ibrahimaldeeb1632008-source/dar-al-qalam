@@ -28,7 +28,6 @@ window.DAR_AL_QALAM = {
     { id: "sharia",      name: "التفسير والعلوم الشرعية" },
     { id: "languages",   name: "تعليم اللغات" },
     { id: "programming", name: "البرمجة" },
-    { id: "production",  name: "الإنتاج والمونتاج" },
     { id: "coloring",    name: "كتب التلوين" }
   ],
 
@@ -80,28 +79,6 @@ window.DAR_AL_QALAM = {
       pages: 327,
       price: 100,
       cover: "cover-cpp.jpg",
-      flag: ""
-    },
-    {
-      id: "montage",
-      slug: "montage",
-      category: "production",
-      title: "المونتاج",
-      line: "دليل عملي لتحرير الفيديو: القرار، والإيقاع، والصوت، واللون، والتسليم.",
-      pages: 24,
-      price: 100,
-      cover: "cover-montage.jpg",
-      flag: ""
-    },
-    {
-      id: "screenwriting",
-      slug: "screenwriting",
-      category: "production",
-      title: "الكتابة للشاشة",
-      line: "دليل السيناريو، مع فيلم قصير كامل مطبوع بالتنسيق المهني.",
-      pages: 22,
-      price: 100,
-      cover: "cover-screenwriting.jpg",
       flag: ""
     },
     {
